@@ -1,0 +1,79 @@
+{
+  "dataset_id": "CN-PETRO-PCF-DEMO-001",
+  "reporting_period": "2025-01",
+  "company_name": "华东石化示范基地",
+  "site_name": "宁东炼化一体化园区",
+  "country": "CN",
+  "currency": "CNY",
+  "methodology": {
+    "standard": "ISO 14067 / TfS PCF Guideline",
+    "system_boundary": "cradle-to-gate",
+    "declared_unit": "1 t product",
+    "default_allocation_method": "质量法"
+  },
+  "shared_unit": {
+    "unit_id": "CDU-VDU-01",
+    "unit_name": "常减压共享单元",
+    "total_shared_emission_tco2e": 7500,
+    "products_count": 3
+  },
+  "products": [
+    {
+      "row_no": 1,
+      "product_id": "PET-NAPHTHA-001",
+      "product_name": "石脑油",
+      "product_category": "炼油中间产品",
+      "cas_number": "8030-30-6",
+      "declared_unit": "t product",
+      "system_boundary": "cradle-to-gate",
+      "output_mass_t": 12000,
+      "lower_heating_value_gj_per_t": 44.2,
+      "market_price_cny_per_t": 6200,
+      "feedstock_emission_tco2e": 19800,
+      "utility_emission_tco2e": 1560,
+      "direct_emission_tco2e": 720,
+      "logistics_emission_tco2e": 180,
+      "shared_unit_allocated_tco2e": 1914.89,
+      "total_product_emission_tco2e": 24174.89,
+      "pcf_tco2e_per_t": 2.015
+    },
+    {
+      "row_no": 2,
+      "product_id": "PET-DIESEL-002",
+      "product_name": "柴油",
+      "product_category": "成品油",
+      "cas_number": "68334-30-5",
+      "declared_unit": "t product",
+      "system_boundary": "cradle-to-gate",
+      "output_mass_t": 20000,
+      "lower_heating_value_gj_per_t": 43.0,
+      "market_price_cny_per_t": 5900,
+      "feedstock_emission_tco2e": 28600,
+      "utility_emission_tco2e": 2140,
+      "direct_emission_tco2e": 980,
+      "logistics_emission_tco2e": 220,
+      "shared_unit_allocated_tco2e": 3191.49,
+      "total_product_emission_tco2e": 35131.49,
+      "pcf_tco2e_per_t": 1.757
+    },
+    {
+      "row_no": 3,
+      "product_id": "PET-VGO-003",
+      "product_name": "减压蜡油",
+      "product_category": "炼油中间产品",
+      "cas_number": "64741-57-7",
+      "declared_unit": "t product",
+      "system_boundary": "cradle-to-gate",
+      "output_mass_t": 15000,
+      "lower_heating_value_gj_per_t": 40.8,
+      "market_price_cny_per_t": 4700,
+      "feedstock_emission_tco2e": 19800,
+      "utility_emission_tco2e": 1680,
+      "direct_emission_tco2e": 760,
+      "logistics_emission_tco2e": 195,
+      "shared_unit_allocated_tco2e": 2393.62,
+      "total_product_emission_tco2e": 24828.62,
+      "pcf_tco2e_per_t": 1.655
+    }
+  ]
+}

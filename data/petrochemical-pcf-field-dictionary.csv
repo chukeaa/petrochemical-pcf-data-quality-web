@@ -1,0 +1,22 @@
+field_name,display_name,required,data_type,unit,description
+dataset_id,数据集编号,yes,string,,统一示例数据集编号
+reporting_period,报告期,yes,string,,核算时间区间
+company_name,企业名称,yes,string,,申报主体名称
+site_name,工厂名称,yes,string,,生产场站
+methodology.system_boundary,系统边界,yes,string,,产品碳足迹边界
+methodology.declared_unit,声明单位,yes,string,,PCF 声明单位
+shared_unit.total_shared_emission_tco2e,共享单元总排放,yes,number,tCO2e,共享单元待分摊排放
+products[].product_id,产品编号,yes,string,,产品唯一标识
+products[].product_name,产品名称,yes,string,,石化产品名称
+products[].cas_number,CAS 号,yes,string,,化学品唯一标识
+products[].declared_unit,产品声明单位,yes,string,,产品结果单位
+products[].output_mass_t,产量,yes,number,t,产品产量
+products[].lower_heating_value_gj_per_t,低位热值,yes,number,GJ/t,热值法分配基础
+products[].market_price_cny_per_t,市场价格,yes,number,CNY/t,经济法分配基础
+products[].feedstock_emission_tco2e,原料上游排放,yes,number,tCO2e,原料获得阶段排放
+products[].utility_emission_tco2e,公用工程排放,yes,number,tCO2e,蒸汽电力等公用工程排放
+products[].direct_emission_tco2e,装置直接排放,yes,number,tCO2e,现场直接排放
+products[].logistics_emission_tco2e,厂内物流排放,yes,number,tCO2e,站内转运与物流排放
+products[].shared_unit_allocated_tco2e,共享单元分摊排放,yes,number,tCO2e,共享装置分配到产品的排放
+products[].total_product_emission_tco2e,产品总排放,yes,number,tCO2e,产品总排放量
+products[].pcf_tco2e_per_t,单位产品碳足迹,yes,number,tCO2e/t,以吨产品为单位的 PCF
