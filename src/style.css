@@ -1,0 +1,116 @@
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Expanded:wght@600;700&family=Source+Serif+4:opsz,wght@8..60,400;600&display=swap");
+
+:root {
+  --bg: #eef1e8;
+  --forest: #17352b;
+  --moss: #6f8c62;
+  --card: rgba(255, 255, 255, 0.7);
+  --line: rgba(23, 53, 43, 0.12);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  color: var(--forest);
+  background:
+    radial-gradient(circle at right top, rgba(111, 140, 98, 0.18), transparent 25%),
+    linear-gradient(180deg, #f8fbf4, var(--bg));
+  font-family: "Source Serif 4", serif;
+}
+
+.workbench {
+  width: min(1180px, calc(100vw - 32px));
+  margin: 0 auto;
+  padding: 28px 0 56px;
+}
+
+.masthead,
+.score-card,
+.dimension-card,
+.table-card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 18px 40px rgba(31, 56, 42, 0.08);
+}
+
+.masthead {
+  padding: 30px;
+  border-radius: 28px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--moss);
+}
+
+h1,
+h2,
+.score-card strong {
+  font-family: "Archivo Expanded", sans-serif;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 4rem);
+  line-height: 1;
+  max-width: 12ch;
+}
+
+.action-row {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+.score-grid,
+.dimension-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.score-card strong {
+  display: block;
+  margin-top: 10px;
+  font-size: 2rem;
+}
+
+.dimension-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+.dimension-card li {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.table-card {
+  margin-top: 20px;
+  border-radius: 28px;
+}
+
+.table-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: baseline;
+}
+
+@media (max-width: 720px) {
+  .table-head {
+    flex-direction: column;
+  }
+}
+
